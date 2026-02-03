@@ -9,7 +9,7 @@ Start the web server by clicking "Go Live" in the bottom right-hand corner.
 
 ## Instructions 
 
-- This activity is a continuation, picks from, the class-03 activity.  Review the `styles/site.css` to see what we are starting with.
+- This activity is a continuation, picks up from, the class-03 activity.  Review the `styles/site.css` to see what we are starting with.
 
 - View `index.html` in your browser using `Go Live` in the bottom right-hand corner.
 
